@@ -2,7 +2,7 @@
   "login": "AnhNgoo",
   "level": 11,
   "overall": "S",
-  "overallPercentile": 0.9558889429458397,
+  "overallPercentile": 0.9560729616547791,
   "layout": "custom",
   "class": {
     "name": "Holy Knight",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 316,
+      "value": 317,
       "rank": "A",
-      "percentile": 0.8845638674255472
+      "percentile": 0.8849609623549796
     },
     {
       "code": "AGI",
-      "value": 77,
+      "value": 79,
       "rank": "S",
-      "percentile": 0.9783988667143193
+      "percentile": 0.9792219179762587
     },
     {
       "code": "INT",
@@ -96,7 +96,7 @@
     {
       "id": "pull-shark",
       "tier": 2,
-      "value": 52
+      "value": 53
     },
     {
       "id": "quickdraw",
@@ -106,12 +106,12 @@
     {
       "id": "yolo",
       "tier": 2,
-      "value": 11
+      "value": 12
     },
     {
       "id": "relentless",
       "tier": 1,
-      "value": 316
+      "value": 317
     },
     {
       "id": "unbroken",
@@ -141,12 +141,12 @@
     {
       "id": "raider",
       "tier": 2,
-      "value": 15
+      "value": 16
     },
     {
       "id": "flawless",
       "tier": 0,
-      "value": 68
+      "value": 67
     },
     {
       "id": "healer",
@@ -186,7 +186,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 78
+      "value": 79
     },
     {
       "id": "daily-grinder",
@@ -221,6 +221,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-01",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-11-30",
         "cleared": 1,
@@ -305,5 +310,5 @@
       "mp"
     ]
   },
-  "syncedAt": "2026-12-01T07:41:18.141Z"
+  "syncedAt": "2026-12-02T14:25:08.136Z"
 }

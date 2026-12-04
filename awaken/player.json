@@ -69,27 +69,6 @@
       "from": "0",
       "to": "1",
       "at": "2026-11-28T00:29:19.114Z"
-    },
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "10",
-      "to": "11",
-      "at": "2026-11-27T00:59:24.099Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "VIT",
-      "from": "A",
-      "to": "S",
-      "at": "2026-11-27T00:59:24.099Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "collector",
-      "from": "1",
-      "to": "2",
-      "at": "2026-11-27T00:59:24.099Z"
     }
   ],
   "achievements": [
@@ -222,6 +201,11 @@
   "quests": {
     "days": [
       {
+        "date": "2026-12-04",
+        "cleared": 0,
+        "total": 3
+      },
+      {
         "date": "2026-12-03",
         "cleared": 1,
         "total": 3
@@ -315,5 +299,5 @@
       "mp"
     ]
   },
-  "syncedAt": "2026-12-03T18:46:38.659Z"
+  "syncedAt": "2026-12-04T23:51:38.452Z"
 }

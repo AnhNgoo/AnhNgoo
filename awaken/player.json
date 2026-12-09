@@ -48,15 +48,7 @@
       "percentile": 0.7154979269401185
     }
   ],
-  "events": [
-    {
-      "kind": "stat",
-      "subject": "VIT",
-      "from": "S",
-      "to": "A",
-      "at": "2026-12-01T07:41:18.141Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -187,6 +179,11 @@
   "quests": {
     "days": [
       {
+        "date": "2026-12-08",
+        "cleared": 0,
+        "total": 3
+      },
+      {
         "date": "2026-12-07",
         "cleared": 0,
         "total": 3
@@ -300,5 +297,5 @@
       "mp"
     ]
   },
-  "syncedAt": "2026-12-08T05:38:52.941Z"
+  "syncedAt": "2026-12-09T02:30:51.634Z"
 }

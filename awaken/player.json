@@ -2,7 +2,7 @@
   "login": "AnhNgoo",
   "level": 11,
   "overall": "S",
-  "overallPercentile": 0.9567344385594074,
+  "overallPercentile": 0.95697570708136,
   "layout": "custom",
   "class": {
     "name": "Holy Knight",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 343,
+      "value": 353,
       "rank": "A",
-      "percentile": 0.8945591011867708
+      "percentile": 0.8979116164420061
     },
     {
       "code": "AGI",
@@ -53,7 +53,7 @@
     {
       "id": "pull-shark",
       "tier": 2,
-      "value": 57
+      "value": 58
     },
     {
       "id": "quickdraw",
@@ -68,7 +68,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 343
+      "value": 353
     },
     {
       "id": "unbroken",
@@ -98,12 +98,12 @@
     {
       "id": "raider",
       "tier": 2,
-      "value": 20
+      "value": 21
     },
     {
       "id": "flawless",
       "tier": 0,
-      "value": 72
+      "value": 73
     },
     {
       "id": "healer",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-25",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-24",
         "cleared": 0,
@@ -378,5 +383,5 @@
       "star"
     ]
   },
-  "syncedAt": "2026-12-24T21:57:08.599Z"
+  "syncedAt": "2026-12-25T21:55:15.263Z"
 }
